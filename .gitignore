@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local data and generated outputs
+Data/
+data/
+Final/
+Review/
+*.sqlite
+*.db
+*.csv
+*.jsonl
+*.png
+
+# OS/editor
+.DS_Store
+.vscode/
